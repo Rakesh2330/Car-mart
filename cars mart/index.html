@@ -11,7 +11,34 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="loading">
+
+  <!-- ==========================================================================
+       0. CINEMATIC LOADING ANIMATION
+       ========================================================================== -->
+  <div id="cinematic-loader">
+    <canvas id="loader-canvas"></canvas>
+    
+    <!-- Controls -->
+    <div class="loader-controls">
+      <button class="loader-btn btn-skip" id="btn-skip-loader">
+        <span>Skip Intro</span> <i class="fa-solid fa-forward-step"></i>
+      </button>
+      <button class="loader-btn btn-audio-toggle" id="btn-audio-toggle">
+        <i class="fa-solid fa-volume-xmark" id="audio-toggle-icon"></i>
+      </button>
+    </div>
+
+    <!-- Text Overlay -->
+    <div class="loader-overlay-text" id="loader-text-container">
+      <div class="loader-subtitle-tag" id="loader-subtitle">CAR MART MYSORE</div>
+      <h2 class="loader-main-title" id="loader-title">EXPERIENCE PURE PERFORMANCE</h2>
+      <div class="loader-status" id="loader-status-container">
+        <span class="loader-bar"></span>
+        <span class="loader-status-text" id="loader-status-text">INITIALIZING SYSTEMS...</span>
+      </div>
+    </div>
+  </div>
 
   <!-- ==========================================================================
        1. NAVIGATION BAR & MEGA MENU
